@@ -414,7 +414,7 @@ function _globalredirect_get_settings($default_only = FALSE) {
  */
 function globalredirect_request_path() {
   if (request_uri()) {
-    if (isset($_REQUEST['q'])) {
+    if (isset($_REQUEST['q']) && is_string($_REQUEST['q'])) {
       $path = $_REQUEST['q'];
     }
     else {
